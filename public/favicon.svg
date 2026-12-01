@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#493426" />
+  <rect x="4" y="4" width="56" height="56" rx="9" stroke="#E8D9C8" stroke-opacity="0.35" stroke-width="1.2" />
+  <text
+    x="50%"
+    y="54%"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="28"
+    font-weight="600"
+    letter-spacing="1.5"
+    fill="#F5EFE6"
+  >SI</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#E8D9C8" />
+  <rect x="28" y="28" width="744" height="464" rx="16" fill="#FFFCF7" stroke="#B9A28B" stroke-width="1.5" />
+  <!-- Subtle editorial grid -->
+  <line x1="60" y1="96" x2="740" y2="96" stroke="#E8D9C8" stroke-width="1.2" />
+  <circle cx="80" cy="64" r="7" fill="#8B6B50" />
+  <circle cx="104" cy="64" r="7" fill="#B9A28B" />
+  <text x="132" y="69" font-family="Georgia, serif" font-size="16" fill="#493426" letter-spacing="1">CANCERCARE COMPANION</text>
+
+  <!-- Left wellness card -->
+  <rect x="64" y="132" width="320" height="320" rx="14" fill="#F5EFE6" stroke="#B9A28B" stroke-opacity="0.6" />
+  <text x="90" y="172" font-family="Georgia, serif" font-size="22" fill="#493426">Daily Care &amp; Support</text>
+  <text x="90" y="198" font-family="sans-serif" font-size="13" fill="#8B6B50">Patient progress &amp; gentle check-ins</text>
+
+  <!-- Progress arc -->
+  <circle cx="224" cy="306" r="72" stroke="#E8D9C8" stroke-width="14" />
+  <path d="M 224 234 A 72 72 0 1 1 160 340" stroke="#493426" stroke-width="14" stroke-linecap="round" />
+  <circle cx="224" cy="306" r="46" fill="#FFFCF7" />
+  <path d="M224 292 C214 282 198 288 202 302 C206 314 224 326 224 326 C224 326 242 314 246 302 C250 288 234 282 224 292 Z" fill="#8B6B50" />
+
+  <!-- Right timeline cards -->
+  <rect x="416" y="132" width="320" height="92" rx="12" fill="#F5EFE6" stroke="#B9A28B" stroke-opacity="0.55" />
+  <rect x="440" y="156" width="12" height="44" rx="6" fill="#493426" />
+  <text x="468" y="175" font-family="Georgia, serif" font-size="17" fill="#493426">Symptom &amp; Mood Log</text>
+  <text x="468" y="199" font-family="sans-serif" font-size="13" fill="#8B6B50">Structured daily reflection entries</text>
+
+  <rect x="416" y="246" width="320" height="92" rx="12" fill="#F5EFE6" stroke="#B9A28B" stroke-opacity="0.55" />
+  <rect x="440" y="270" width="12" height="44" rx="6" fill="#8B6B50" />
+  <text x="468" y="289" font-family="Georgia, serif" font-size="17" fill="#493426">Treatment Milestones</text>
+  <text x="468" y="313" font-family="sans-serif" font-size="13" fill="#8B6B50">Medication &amp; appointment cadence</text>
+
+  <rect x="416" y="360" width="320" height="92" rx="12" fill="#493426" />
+  <text x="444" y="399" font-family="Georgia, serif" font-size="17" fill="#FFFCF7">Caregiver &amp; Support Notes</text>
+  <text x="444" y="424" font-family="sans-serif" font-size="13" fill="#E8D9C8">Clear summaries for clinical visits</text>
+</svg>
